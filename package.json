@@ -20,7 +20,7 @@
     "@stripe/stripe-js": "^1.35.0",
     "antd": "^5.1.4",
     "autosize": "^5.0.1",
-    "axios": "^0.27.2",
+    "axios": "^1.13.5",
     "cookie-cutter": "^0.2.0",
     "date-fns": "^2.29.2",
     "firebase": "^9.9.3",
